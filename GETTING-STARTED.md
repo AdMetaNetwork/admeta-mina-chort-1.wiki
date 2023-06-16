@@ -1,3 +1,5 @@
+# **GETTING STARTED**
+
 ## OverView
 
 AdMeta is a privacy-preserving advertising platform tailored for Web3 and Metaverse. We offer customized advertising services without compromising user privacy.
@@ -43,4 +45,50 @@ AdMeta is a powerful, ZK based, fully Web3-designed and customized Web3 advertis
 **AdMeta DAO:** AdMeta will create the first advertising type of Web3 DAO, which uses decentralized governance to manage decision-making and resource allocation in specific ecosystems. 
 
 > Welcome to AdMeta World!
->
+> 
+
+# Table of Contents
+
+# Roadmap
+
+The roadmap informs our audience of the planned features and releases while also serving as a roadmap for developing and directing the business and its technology. The AdMeta plan, which emphasizes innovation and expansion, is evidence of the company's dedication to expanding the potential of blockchain Web3 advertising protocol.
+
+Please note that there are many things that could change the ordering of these priorities including massive traction, breakthrough research, and feedback from the community. In addition, it should be understood that these are projections that we are making to the best of our ability but are subject to many potential disruptions.
+
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/f89308fd-139f-488b-95cd-e0ed50347819/Untitled.png)
+
+***Let us know where you want us to go next!***
+
+**Phase 1**
+
+- Complete the initial version of the project development
+- White paper realse
+- Formation of DAO
+- Multimedia community construction(Discord,Twitter…)
+- Media public releases
+- Round 1 NFT airdrop
+- Hackaton
+
+**Phase 2**
+
+- Official internal Testing
+- Optimization before THE launch
+- Gain Social Media Buzz
+- Round 2 NFT airdrop
+- SmartContract announcement
+
+**Phase 3**
+
+- Project alpha testing version Launched
+- IDO launchpad
+- IGO launchpad
+- Add Defi related features
+- Token airdrop
+- LP farming on DEXs
+
+**Phase 4**
+
+- Expand to other public chains
+- Launch of own sidechain
+- Millions of Advertisers and Users from WEB3 and WEB2
+- Comming soon…
