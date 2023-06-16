@@ -40,7 +40,7 @@ The flow of AdMeta within the ecosystem could be represented as follows
 - Coupons/vouchers marketplace
 - Token redeem for value added services from advertisers
 
-## **AdMeta DAO**
+# **AdMeta DAO**
 
 # Resources & Links
 
