@@ -56,4 +56,5 @@ The AdMeta Blockchain implementation, with main functionalities of ad management
 **Privacy and storage layer**
 
 The decentralized storage layer for both private and public data. The privacy layer guarantees that only users themselves can access their data.
+
 ![Untitled](https://github.com/AdMetaNetwork/mina-chort/blob/main/img/privacylayer.png)
