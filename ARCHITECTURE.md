@@ -4,7 +4,7 @@
 
 AdMeta is a privacy-preserving advertising platform tailored for Web3 and Metaverse. We offer customized advertising services without compromising user privacy.The workflow presented now is from Admeta. In Admeta's product, we have designed three different roles in total, namely advertiser, user, and publisher. They each constitute the three indispensable roles in the Admeta ecosystem, maintaining the benign operation of the entire advertising ecosystem.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/3945c7ec-5316-4fb8-95bc-e14b63cb18cf/Untitled.png)
+![Untitled](https://github.com/AdMetaNetwork/mina-chort/blob/main/img/workflow.png)
 
 **Advertiser**
 
@@ -15,7 +15,7 @@ Advertisers pay a certain deposit to obtain the right to publish advertisements.
 
 In this process, advertisers submit ads with specific tasks or rules, such as connecting their wallets, following official Twitter accounts, or completing NFT purchases in certain collections. Advertisers can also specify user groups as target audiences to maximize conversion rates. Because all of this occurs on the blockchain, all data (including conversion rates and other marketing KPIs) is transparent and traceable.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/c7ac887c-b7dc-4958-8d8b-eef5323502f4/Untitled.png)
+![Untitled](https://github.com/AdMetaNetwork/mina-chort/blob/main/img/advertiser.png)
 
 **Publisher**
 
@@ -24,7 +24,7 @@ In this process, advertisers submit ads with specific tasks or rules, such as co
 
 As a new role in recent years, web3 publishers have a large number of users and high-quality advertising positions compared to traditional web2 advertising publishers, but they lack advertising resources and information sources. AdMeta will fill this gap. Different types of web3 publishers can contact advertisers on our platform or bid for their own display platforms on the platform to obtain the most suitable advertising resources for their platforms. Please note that all of this is transparent, public, and traceable.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/16d3fdc2-4e86-4a68-982d-03f4ee31e15c/Untitled.png)
+![Untitled](https://github.com/AdMetaNetwork/mina-chort/blob/main/img/publishers.png)
 
 **User**
 
@@ -35,7 +35,7 @@ Users can encounter ad tasks placed by advertisers on the AdMeta platform or thr
 
 While protecting user privacy, user identity data sources are crucial for **precise targeting**. AdMeta expands our user identity data sources through various means such as DID, SBT, and AdMeta native.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/3736fc10-0f42-42ce-ba65-f168ecea314a/Untitled.png)
+![Untitled](https://github.com/AdMetaNetwork/mina-chort/blob/main/img/user.png)
 
 ## Product Architecture
 
@@ -45,14 +45,15 @@ Admeta's products can be divided into three layers in total.Admeta combines on-c
 
 Products such as Webapp, Extension and SDK that interact with users, advertisers and publishers directly
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/9f1e71f7-1c92-42b9-b8c1-da732dab078c/Untitled.png)
+![Untitled](https://github.com/AdMetaNetwork/mina-chort/blob/main/img/appliactionlayer.png)
 
 **Cross-chain middleware**
 
 The AdMeta Blockchain implementation, with main functionalities of ad management, ad matching, bidding,governance etc.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/929ad32f-ad5a-4355-a2cf-256eda3a53fe/Untitled.png)
+![Untitled](https://github.com/AdMetaNetwork/mina-chort/blob/main/img/crosschain.png)
 
 **Privacy and storage layer**
 
 The decentralized storage layer for both private and public data. The privacy layer guarantees that only users themselves can access their data.
+![Untitled](https://github.com/AdMetaNetwork/mina-chort/blob/main/img/privacylayer.png)
