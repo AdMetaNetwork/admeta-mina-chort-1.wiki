@@ -4,7 +4,7 @@
 
 AdMeta is a privacy-preserving advertising platform tailored for Web3 and Metaverse. We offer customized advertising services without compromising user privacy.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/4637aad0-79f1-4e7e-841f-4348ba60ca0d/Untitled.png)
+![Untivtled](https://www.baidu.com/img/PCfb_5bf082d29588c07f842ccde3f97243ea.png)
 
 AdMeta is a ZK based Web3 advertising protocol, completely designed and customized for Web3.
 
@@ -46,8 +46,6 @@ AdMeta is a powerful, ZK based, fully Web3-designed and customized Web3 advertis
 
 > Welcome to AdMeta World!
 > 
-
-# Table of Contents
 
 # Roadmap
 
