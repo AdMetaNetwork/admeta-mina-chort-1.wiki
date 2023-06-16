@@ -47,7 +47,7 @@ AdMeta is a powerful, ZK based, fully Web3-designed and customized Web3 advertis
 > Welcome to AdMeta World!
 > 
 
-# Roadmap
+## Roadmap
 
 The roadmap informs our audience of the planned features and releases while also serving as a roadmap for developing and directing the business and its technology. The AdMeta plan, which emphasizes innovation and expansion, is evidence of the company's dedication to expanding the potential of blockchain Web3 advertising protocol.
 
