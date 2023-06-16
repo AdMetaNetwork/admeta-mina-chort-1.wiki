@@ -39,3 +39,21 @@ The flow of AdMeta within the ecosystem could be represented as follows
 - Staking to validators and getting validation rewards
 - Coupons/vouchers marketplace
 - Token redeem for value added services from advertisers
+
+## AdMeta DAO
+
+# Resources & Links
+
+## **Community Resources & Links**
+
+AdMeta is built for YOU. Here are some ways to get involved in the Admeta community:
+
+****Social Channels****
+
+🌐 **Website**: \\(https://vertexprotocol.io/)
+
+🐦 **Twitter**: \\(https://twitter.com/vertex_protocol)
+
+👋 **Discord**: (https://discord.com/invite/vertexprotocol)
+
+📖 **Blog**: (https://medium.com/@vertexprotocol)
