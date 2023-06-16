@@ -1,4 +1,5 @@
 Welcome to the mina-chort wiki!
+
 In this gitbook, the reader can learn about AdMeta NetWork, its architecture, nodes, apps as well as its tokenomics. At the top of most pages, a short description has been provided to help readers have a general idea of the content
 
 **GETTING STARTED**
