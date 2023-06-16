@@ -1,6 +1,6 @@
 # **COMMUNITY,ECONOMY,AND DAO**
 
-## **ECONOMY**
+## **Economy**
 
 We are excited about the opportunity to build new business models with ZK-based Web3 advertising protocol-driven economy, including revenue and token models. ADM will provide immediate liquidity for users and investors. The valuation of ADM tokens is calculated based on users,advertisers and publishers’ activities on our platform.
 
@@ -40,7 +40,7 @@ The flow of AdMeta within the ecosystem could be represented as follows
 - Coupons/vouchers marketplace
 - Token redeem for value added services from advertisers
 
-## AdMeta DAO
+## **AdMeta DAO**
 
 # Resources & Links
 
@@ -50,10 +50,10 @@ AdMeta is built for YOU. Here are some ways to get involved in the Admeta commun
 
 ****Social Channels****
 
-🌐 **Website**: \\(https://vertexprotocol.io/)
+🌐 **Website**: (https://admeta.network/)
 
-🐦 **Twitter**: \\(https://twitter.com/vertex_protocol)
+🐦 **Twitter**: (https://twitter.com/AdMetaNetwork)
 
-👋 **Discord**: (https://discord.com/invite/vertexprotocol)
+👋 **Discord**: (https://discord.com/invite/TSSVZZVAM2)
 
-📖 **Blog**: (https://medium.com/@vertexprotocol)
+📖 **Telegram**: (https://t.me/admetanetwork)
