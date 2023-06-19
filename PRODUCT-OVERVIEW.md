@@ -1,6 +1,6 @@
 # PRODUCT OVERVIEW
 ## Browser Extension
-
+ 
 AdMeta's browser extension is specifically designed to provide Web3 projects with a powerful, privacy-protected advertising solution. By analyzing user behavior on and off the blockchain, AdMeta's browser extension can help advertisers deliver diverse ad formats and precise ad placements while ensuring complete user privacy. 
 
 The browser extension also offers users data ownership and monetization without compromising privacy, making it an ideal tool for Web3 content creators and Metaverse landholders. 
